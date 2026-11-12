@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nexjs-app-test
+  description: "NextJS App Test"
+  annotations:
+    github.com/project-slug: unir-idp-tfm/svc-nexjs-app-test
+    backstage.io/source-location: url:https://github.com/unir-idp-tfm/svc-nexjs-app-test
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: nexjs-app-test
+    backstage.io/kubernetes-namespace: svc-nexjs-app-test
+    argocd/app-name: nexjs-app-test
+  tags:
+    - nextjs
+    - typescript
+    - web
+  links:
+    - url: http://nexjs-app-test.idp.local
+      title: Aplicación desplegada
+      icon: web
+    - url: https://github.com/unir-idp-tfm/svc-nexjs-app-test/actions
+      title: Integración continua
+      icon: github
+    - url: https://github.com/unir-idp-tfm/idp-gitops/tree/main/apps/nexjs-app-test
+      title: Manifiestos (GitOps)
+      icon: github
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:default/daniel130300
